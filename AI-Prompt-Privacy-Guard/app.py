@@ -7,7 +7,7 @@ st.set_page_config(page_title="AI-Prompt Privacy Guard", page_icon="🛡️", la
 PATTERNS = {
     "CNIC": r"\b\d{5}-\d{7}-\d{1}\b",
     "IBAN": r"\bPK\d{2}[A-Z]{4}\d{16}\b",
-    "API_KEY": r"\b(?:sk-|ghp_|AIza)[A-Za-z0-9_\-]{12,}\b",
+    "API_KEY": r"\b(?:sk-(?:live|test)_|sk-|ghp_|AIza)[A-Za-z0-9_-]{12,}\b",
     "CARD": r"\b(?:\d{4}[-\s]?){3}\d{4}\b",
     "EMAIL": r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b",
     "PHONE": r"\b(?:\+92|0)?3\d{2}[-\s]?\d{7}\b"
