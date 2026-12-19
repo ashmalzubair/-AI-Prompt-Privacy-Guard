@@ -106,4 +106,4 @@ with tab2:
             st.code(final_text, language=None)
 
 st.divider()
-st.caption("🔐 Zero-Storage Guarantee: All masking and restoring happens in temporary session memory—nothing is saved to any database.")
+st.caption("🔐 Privacy Notice: Original values are held temporarily in Streamlit session memory for restoration. This app does not configure a database to store them. Text is processed by the app's hosting server. Only paste sanitized text into external AI platforms.")
